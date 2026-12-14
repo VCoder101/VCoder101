@@ -1,52 +1,83 @@
-<h1 align="center">Hi, I'm VCoder101 👋</h1>
+<div align="center">
 
-<p align="center">
-  <strong>AI builder · Open-source engineer · Agent systems enthusiast</strong>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1200&color=EF4444&center=true&vCenter=true&width=760&lines=VCODER101;Teacher+by+day.+Hunter+by+night.;Django+security+%C2%B7+AI+agents+%C2%B7+automation" alt="VCODER101 — Teacher by day. Hunter by night." />
 
-<p align="center">
-  I build practical tools around large language models, developer workflows, and autonomous agents.
-</p>
+**Open-Source Security · Applied AI Agents · ICT Education**
+San Juan de la Maguana, Dominican Republic 🇩🇴
 
-<p align="center">
-  <a href="https://github.com/VCoder101?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
-  <a href="https://github.com/VCoder101?tab=followers"><img src="https://img.shields.io/github/followers/VCoder101?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers"></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Viterlin_Ram%C3%ADrez_Ledesma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viterlin-ram%C3%ADrez-ledesma-214ba01b9/)
+[![Django](https://img.shields.io/badge/Django-security_contributor-092E20?style=flat-square&logo=django&logoColor=white)](https://github.com/django/django/pull/22401)
+[![Patch Rewards](https://img.shields.io/badge/Google-Patch_Rewards-4285F4?style=flat-square&logo=google&logoColor=white)](https://bughunters.google.com/about/rules/6330528258642432/google-patch-rewards-rules)
+![Profile views](https://komarev.com/ghpvc/?username=VCoder101&style=flat-square&color=EF4444&label=views)
 
-## About me
+</div>
 
-- 🤖 Building tools that make AI more capable, accessible, and useful
-- 🧪 Exploring LLM fine-tuning, model routing, and agentic systems
-- 🛠️ Interested in developer tools, reverse engineering, and automation
-- 🌱 Always learning, experimenting, and shipping
-
-## Featured projects
-
-| Project | What it does |
-| --- | --- |
-| [**Soup-ia-train**](https://github.com/VCoder101/Soup-ia-train) | Fine-tune LLMs from one YAML file, with layer streaming for modest GPU hardware. |
-| [**freellmapi-22**](https://github.com/VCoder101/freellmapi-22) | One OpenAI-compatible API across many free model providers, with routing and failover. |
-| [**free-claude-code-v**](https://github.com/VCoder101/free-claude-code-v) | Use multiple coding agents and model providers from your terminal, IDE, or browser. |
-| [**REA2**](https://github.com/VCoder101/REA2) | Reverse-engineer applications with agents, from behavior down to native binaries. |
-| [**humanizer**](https://github.com/VCoder101/humanizer) | An agent skill for making AI-assisted writing sound more natural. |
-
-## Current focus
-
-```text
-LLMs                 Fine-tuning · inference · model routing
-Agent systems        Tool use · automation · multi-agent workflows
-Developer tools      CLI experiences · APIs · reproducible workflows
+```console
+vcoder101@kali:~$ whoami
 ```
 
-## GitHub activity
+**Viterlin Ramírez Ledesma (`VCoder101`)** — ICT Coordinator & English Teacher at a public school in the Dominican Republic, and an open-source security contributor after hours. I harden the frameworks everyone else ships on, and I build AI agent systems that do real work on modest hardware — because that's the hardware we have.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VCoder101&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VCoder101&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Top languages">
-</p>
+```python
+classroom_mode = True        # 08:00–16:00 AST
+hunter_mode    = True        # after that
+budget         = "zero"      # resourcefulness is the exploit
+```
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=VCoder101&style=flat-square&color=blueviolet" alt="Profile views">
-</p>
+```console
+vcoder101@kali:~$ cat focus.txt
+```
 
-<p align="center"><em>Build boldly. Learn continuously. Share what works.</em></p>
+- 🛡️ **Framework Security Hardening:** Django system checks and secure-by-default configuration — CSP deployment checks (**`security.W028`**, [PR #22401](https://github.com/django/django/pull/22401), accepted ticket [#37567](https://code.djangoproject.com/ticket/37567)), coordinated disclosure through Django Security and **Google Patch Rewards**.
+- 🤖 **Applied AI Agent Systems:** multi-agent production pipelines where specialized agents research, build and verify under human direction; local-first tooling, model routing across free providers, and security review skills for coding agents.
+- 🎓 **ICT in Education:** school network administration (UniFi), teacher enablement, and practical technology for classrooms with real constraints.
+
+> ⚠️ **Authorized use only.** Everything security-related here is built for scoped engagements, bug bounty programs, CTFs and systems I own or am authorized to test. Nothing is intended for use against systems without explicit permission.
+
+## 🎯 Upstream Pipeline — Django
+
+| Ticket | Work | Status |
+| --- | --- | --- |
+| [#37567](https://code.djangoproject.com/ticket/37567) | `security.W028` — warn when `ContentSecurityPolicyMiddleware` is missing while `SECURE_CSP` is set | 🟢 [PR #22401](https://github.com/django/django/pull/22401) in review · 31/31 checks green |
+| [#37595](https://code.djangoproject.com/ticket/37595) | Clarify `SECURE_CSP` handling of empty directive values | 🟡 Claimed · patch ready, queued |
+| [#37583](https://code.djangoproject.com/ticket/37583) | `set_script_prefix()` should reject URL schemes and hosts | 🟡 Patch prepared · awaiting triage |
+| [#37568](https://code.djangoproject.com/ticket/37568) · [#37569](https://code.djangoproject.com/ticket/37569) | Security hardening reports | 🔵 Reported · in triage |
+
+## ⚔️ Arsenal
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| 🍲 [**Soup-ia-train**](https://github.com/VCoder101/Soup-ia-train) | `Python` · `LLM` | Fine-tune LLMs from one YAML file, with layer streaming for modest GPU hardware |
+| 🔀 [**freellmapi-22**](https://github.com/VCoder101/freellmapi-22) | `API` · `Routing` | One OpenAI-compatible API across many free model providers, with routing and failover |
+| 💻 [**free-claude-code-v**](https://github.com/VCoder101/free-claude-code-v) | `Agents` · `CLI` | Multiple coding agents and model providers from terminal, IDE or browser |
+| 🔍 [**REA2**](https://github.com/VCoder101/REA2) | `Reverse Eng.` | Reverse-engineer applications with agents, from behavior down to native binaries |
+| ✍️ [**humanizer**](https://github.com/VCoder101/humanizer) | `Skill` | Agent skill for making AI-assisted writing sound natural |
+
+## 🧰 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![UniFi](https://img.shields.io/badge/UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white)
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![VCoder101's GitHub stats](https://github-readme-stats.vercel.app/api?username=VCoder101&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VCoder101&layout=compact&hide_border=true&theme=tokyonight)
+
+</div>
+
+---
+
+<div align="center">
+
+*They gave me a classroom. I turned it into a lab.*
+**Build boldly. Verify everything. Ship it.** 🇩🇴
+
+</div>
