@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/korillo-hacker-banner.webp" alt="VCODER101 — Korillo in hacker mode" width="100%" />
+<img src="assets/hacker-banner.webp" alt="VCODER101 — hacker mode" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=EF4444&center=true&vCenter=true&width=760&lines=Teacher+by+day.+Hunter+by+night.;Django+security+%C2%B7+AI+agents+%C2%B7+automation;San+Juan+de+la+Maguana%2C+Dominican+Republic" alt="Teacher by day. Hunter by night." />
 
@@ -37,7 +37,7 @@ vcoder101@kali:~$ cat focus.txt
 > ⚠️ **Authorized use only.** Everything security-related here is built for scoped engagements, bug bounty programs, CTFs and systems I own or am authorized to test. Nothing is intended for use against systems without explicit permission.
 
 <div align="center">
-<img src="assets/korillo-anime-panel.gif" alt="Korillo — anime hacker mode" width="100%" />
+<img src="assets/anime-panel.gif" alt="Anime hacker mode" width="100%" />
 </div>
 
 ## 🎯 Upstream Pipeline — Django
