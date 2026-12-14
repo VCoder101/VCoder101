@@ -1,14 +1,16 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1200&color=EF4444&center=true&vCenter=true&width=760&lines=VCODER101;Teacher+by+day.+Hunter+by+night.;Django+security+%C2%B7+AI+agents+%C2%B7+automation" alt="VCODER101 — Teacher by day. Hunter by night." />
+<img src="assets/korillo-hacker-banner.webp" alt="VCODER101 — Korillo in hacker mode" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=EF4444&center=true&vCenter=true&width=760&lines=Teacher+by+day.+Hunter+by+night.;Django+security+%C2%B7+AI+agents+%C2%B7+automation;San+Juan+de+la+Maguana%2C+Dominican+Republic" alt="Teacher by day. Hunter by night." />
 
 **Open-Source Security · Applied AI Agents · ICT Education**
-San Juan de la Maguana, Dominican Republic 🇩🇴
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Viterlin_Ram%C3%ADrez_Ledesma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viterlin-ram%C3%ADrez-ledesma-214ba01b9/)
 [![Django](https://img.shields.io/badge/Django-security_contributor-092E20?style=flat-square&logo=django&logoColor=white)](https://github.com/django/django/pull/22401)
 [![Patch Rewards](https://img.shields.io/badge/Google-Patch_Rewards-4285F4?style=flat-square&logo=google&logoColor=white)](https://bughunters.google.com/about/rules/6330528258642432/google-patch-rewards-rules)
 ![Profile views](https://komarev.com/ghpvc/?username=VCoder101&style=flat-square&color=EF4444&label=views)
+![Followers](https://img.shields.io/github/followers/VCoder101?style=flat-square&color=17171b&labelColor=EF4444&logo=github)
 
 </div>
 
@@ -16,7 +18,7 @@ San Juan de la Maguana, Dominican Republic 🇩🇴
 vcoder101@kali:~$ whoami
 ```
 
-**Viterlin Ramírez Ledesma (`VCoder101`)** — ICT Coordinator & English Teacher at a public school in the Dominican Republic, and an open-source security contributor after hours. I harden the frameworks everyone else ships on, and I build AI agent systems that do real work on modest hardware — because that's the hardware we have.
+**Viterlin Ramírez Ledesma (`VCoder101`)** — ICT Coordinator & English Teacher at a public school in the Dominican Republic 🇩🇴, and an open-source security contributor after hours. I harden the frameworks everyone else ships on, and I build AI agent systems that do real work on modest hardware — because that's the hardware we have.
 
 ```python
 classroom_mode = True        # 08:00–16:00 AST
@@ -33,6 +35,10 @@ vcoder101@kali:~$ cat focus.txt
 - 🎓 **ICT in Education:** school network administration (UniFi), teacher enablement, and practical technology for classrooms with real constraints.
 
 > ⚠️ **Authorized use only.** Everything security-related here is built for scoped engagements, bug bounty programs, CTFs and systems I own or am authorized to test. Nothing is intended for use against systems without explicit permission.
+
+<div align="center">
+<img src="assets/korillo-anime-panel.gif" alt="Korillo — anime hacker mode" width="100%" />
+</div>
 
 ## 🎯 Upstream Pipeline — Django
 
@@ -53,6 +59,21 @@ vcoder101@kali:~$ cat focus.txt
 | 🔍 [**REA2**](https://github.com/VCoder101/REA2) | `Reverse Eng.` | Reverse-engineer applications with agents, from behavior down to native binaries |
 | ✍️ [**humanizer**](https://github.com/VCoder101/humanizer) | `Skill` | Agent skill for making AI-assisted writing sound natural |
 
+## 💼 Experience
+
+| Period | Role | Where |
+| --- | --- | --- |
+| Present | 🖥️ ICT Coordinator & English Teacher | Escuela Emilio Prud'Homme · San Juan de la Maguana, DO |
+| Present | 🛡️ Open-Source Security Contributor | Django · Google Patch Rewards |
+| Present | 🤖 AI Agent Systems Builder | Independent |
+
+## 🎓 Education
+
+| Degree | Institution |
+| --- | --- |
+| Bachelor's in Education — Foreign Languages / English | Universidad Central del Este (UCE) |
+| Graduate Diplomas in Education & ICT | ISFODOSU |
+
 ## 🧰 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -70,6 +91,12 @@ vcoder101@kali:~$ cat focus.txt
 
 ![VCoder101's GitHub stats](https://github-readme-stats.vercel.app/api?username=VCoder101&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VCoder101&layout=compact&hide_border=true&theme=tokyonight)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=VCoder101&theme=tokyonight&hide_border=true)
+
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=VCoder101&theme=tokyo-night&hide_border=true&area=true)
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=VCoder101&theme=tokyonight&no-frame=true&column=7&margin-w=6)
 
 </div>
 
