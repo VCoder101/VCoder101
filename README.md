@@ -92,18 +92,9 @@ vcoder101@kali:~$ cat focus.txt
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
-![VCoder101's GitHub stats](https://github-readme-stats.vercel.app/api?username=VCoder101&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VCoder101&layout=compact&hide_border=true&theme=tokyonight)
-
-![GitHub streak](https://streak-stats.demolab.com/?user=VCoder101&theme=tokyonight&hide_border=true)
-
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=VCoder101&theme=tokyo-night&hide_border=true&area=true)
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=VCoder101&theme=tokyonight&no-frame=true&column=7&margin-w=6)
-
-</div>
+<p align="center">
+  <img src="assets/stats/metrics.svg" alt="VCoder101 GitHub metrics — auto-regenerated every 6 hours" width="100%" />
+</p>
 
 ---
 
