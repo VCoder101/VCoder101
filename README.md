@@ -49,6 +49,11 @@ vcoder101@kali:~$ cat focus.txt
 | [#37583](https://code.djangoproject.com/ticket/37583) | `set_script_prefix()` should reject URL schemes and hosts | 🟡 Patch prepared · awaiting triage |
 | [#37568](https://code.djangoproject.com/ticket/37568) · [#37569](https://code.djangoproject.com/ticket/37569) | Security hardening reports | 🔵 Reported · in triage |
 
+<p align="center">
+  <a href="https://github.com/django/django/pull/22401"><img src="assets/cards/django.svg" alt="Django contribution card" width="400" /></a>
+  <a href="https://bughunters.google.com/about/rules/6330528258642432/google-patch-rewards-rules"><img src="assets/cards/patch-rewards.svg" alt="Google Patch Rewards card" width="400" /></a>
+</p>
+
 ## ⚔️ Arsenal
 
 | Project | Stack | Description |
